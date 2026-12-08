@@ -41,6 +41,6 @@ Full Investigation Report
 You can view my full step by step PDF report with all the Splunk and Wireshark screenshots right here:
 
 Click here to view the full PDF writeup
-[](https://github.com/user-attachments/files/36068646/DomainNance.Write.Up.1.pdf)
+https://github.com/user-attachments/files/36068646/DomainNance.Write.Up.1.pdf
 
 Author: Daniel Badawi
